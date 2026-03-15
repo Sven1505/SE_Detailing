@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SE.Detailing | Professional Car Detailing</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0e0e0e;
+color:white;
+line-height:1.6;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:#000;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+letter-spacing:2px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:15px;
+opacity:.8;
+}
+
+nav a:hover{
+opacity:1;
+}
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+background:rgba(0,0,0,.6);
+padding:40px;
+border-radius:10px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:25px;
+}
+
+.btn{
+background:#00c2ff;
+padding:14px 28px;
+border-radius:6px;
+color:black;
+font-weight:700;
+text-decoration:none;
+}
+
+.section{
+padding:90px 10%;
+text-align:center;
+}
+
+.section h2{
+font-size:32px;
+margin-bottom:40px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#161616;
+padding:30px;
+border-radius:10px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.pricing{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+}
+
+.price-card{
+background:#161616;
+padding:30px;
+border-radius:10px;
+}
+
+.price{
+font-size:28px;
+color:#00c2ff;
+margin-top:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:8px;
+}
+
+.contact{
+background:#111;
+}
+
+.contact p{
+margin-bottom:20px;
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:black;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">SE.Detailing</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Premium Car Detailing</h1>
+
+<p>Interior Cleaning • Exterior Detail • Headlight Restoration</p>
+
+<a href="#contact" class="btn">Book Now</a>
+
+</div>
+
+</section>
+
+<section id="services" class="section">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Interior Detailing</h3>
+<p>Deep cleaning for seats, carpets, dashboards, and all interior surfaces.</p>
+</div>
+
+<div class="card">
+<h3>Exterior Detail</h3>
+<p>Professional wash, wheel cleaning, wax protection, and shine.</p>
+</div>
+
+<div class="card">
+<h3>Headlight Restoration</h3>
+<p>Remove oxidation and restore headlights to a clear finish.</p>
+</div>
+
+<div class="card">
+<h3>Full Detail</h3>
+<p>Complete interior and exterior restoration package.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="pricing" class="section">
+
+<h2>Pricing</h2>
+
+<div class="pricing">
+
+<div class="price-card">
+<h3>Quick Wash</h3>
+<p class="price">$20</p>
+</div>
+
+<div class="price-card">
+<h3>Interior Detail</h3>
+<p class="price">$60+</p>
+</div>
+
+<div class="price-card">
+<h3>Full Detail</h3>
+<p class="price">$120+</p>
+</div>
+
+<div class="price-card">
+<h3>Headlight Restoration</h3>
+<p class="price">$40</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery" class="section">
+
+<h2>Recent Work</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1607863680198-23d4b2565df0">
+
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d">
+
+<img src="https://images.unsplash.com/photo-1616788494707-ec28f08d05a1">
+
+<img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c">
+
+</div>
+
+</section>
+
+<section id="contact" class="section contact">
+
+<h2>Book an Appointment</h2>
+
+<p>Call or message us to schedule your detail.</p>
+
+<p>
+
+Phone: YOUR NUMBER<br><br>
+
+Instagram: @SE.Detailing
+
+</p>
+
+<a class="btn" href="#">Contact Us</a>
+
+</section>
+
+<footer>
+
+SE.Detailing © 2026
+
+</footer>
+
+</body>
+
+</html>
